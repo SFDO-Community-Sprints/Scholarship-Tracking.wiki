@@ -6,12 +6,12 @@ BELOW CONTENT TO USE TO CREATE YOUR FIRST WIKI PAGE TO HOUSE DETAILS ABOUT YOUR 
 2. Update that wiki page with details from the Sprint. 
 3. Copy that format for the next Sprint.
 
-## Sprint (DATE): 
+## Sprint (Nov 2-3): 
 # Project Team & Accomplishments
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
-Enter persons name   | Group Leader  | [fakeusername](https://github.com/fakeusername)    | 
+Enter persons name   | Group Leader  | [salesforceglee](https://github.com/salesforceglee)    | 
 Enter persons name   | Contributor   |                                                    | Enter working group name
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
