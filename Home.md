@@ -22,8 +22,16 @@ We started high level documentation & strategies for this project to built out i
 
 Full Name            | Team Role     | Github Username                                    | Working Group? 
 ------------         | ------------- | -------------                                      |-------------   
-Enter persons name   | Group Leader  | [salesforceglee](https://github.com/salesforceglee)    | 
-Enter persons name   | Contributor   |                                                    | Enter working group name
+Gordon Lee   | Group Leader  | [salesforceglee](https://github.com/salesforceglee)    | 
+Daniel Peter   | Contributor   | [danieljpeter](https://github.com/danieljpeter)                                                       | Enter working group name
+Michelle Schafer| Contributor   | [mfschafer](https://github.com/mfschafer)                                                       | Enter working group name
+Clara Katsman| Contributor   | [clarakatsman](https://github.com/clarakatsman)                                                       | Enter working group name
+Bryce Mortier| Contributor   | [bmortier13](https://github.com/bmortier13)                                                       | Enter working group name
+Delilah Marto| Contributor   | [delilahmarto](https://github.com/delilahmarto)                                                       | Enter working group name
+Jonathan Foerster| Contributor   | [jfoerst@gmail.com](mailto:jfoerst@gmail.com)                                                     | Enter working group name
+Krish Thukral| Contributor   | [krish.thukral@gmail.com](mailto:krish.thukral@gmail.com)                                                      | Enter working group name
+Cynthia Hill| Contributor   | [chill97](https://github.com/chill97)                                                       | Enter working group name
+
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
 Replace with the goals your team would like to continue working on next time.
