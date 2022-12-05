@@ -31,6 +31,7 @@ Delilah Marto| Contributor   | [delilahmarto](https://github.com/delilahmarto)  
 Jonathan Foerster| Contributor   | [jfoerst@gmail.com](mailto:jfoerst@gmail.com)                                                     | Enter working group name
 Krish Thukral| Contributor   | [krish.thukral@gmail.com](mailto:krish.thukral@gmail.com)                                                      | Enter working group name
 Cynthia Hill| Contributor   | [chill97](https://github.com/chill97)                                                       | Enter working group name
+Tasha Rucker| Contributor   | [tasha@getreadycrm.com](mailto:tasha@getreadycrm.com)                                                       | Enter working group name
 
 
 # Future Contributions (AKA what were you unable to finish at the Sprint)
